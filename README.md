@@ -13,9 +13,7 @@ An ESP32 reads temperature and humidity from a DHT22 and publishes them over MQT
 2. Copy in `sketch.ino`, `diagram.json` and `libraries.txt`.
 3. Change `TOPIC` in `sketch.ino` to something unique.
 4. Start the simulation and open the Serial Monitor.
-5. Open https://www.hivemq.com/demos/websocket-client/, connect, and subscribe to the same topic.
 
-## LED status
 
 | LED | Meaning |
 |---|---|
